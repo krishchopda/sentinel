@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+build/
+__pycache__/
+*.so
+*.pyc
+.env
+.DS_Store
